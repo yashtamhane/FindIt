@@ -1,0 +1,14 @@
+fastapi>=0.115.0
+uvicorn>=0.31.0
+streamlit>=1.38.0
+opencv-python>=4.10.0
+torch>=2.4.0
+torchvision>=0.19.0
+transformers>=4.46.0
+pillow>=10.4.0
+ffmpeg-python>=0.2.0
+numpy>=2.1.0
+pillow-heif>=0.16.0
+python-multipart>=0.0.9
+easyocr>=1.7.0
+pyspellchecker>=0.7.0
