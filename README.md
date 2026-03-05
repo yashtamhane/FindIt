@@ -20,25 +20,25 @@
 ### Option 1 — Install & run (recommended)
 
 ```bash
-git clone https://github.com/your-username/FindIt
+git clone https://github.com/yashtamhane/FindIt
 cd FindIt
 pip install -e .
 findit
 ```
 
-Then open **http://localhost:8501** in your browser. That's it — one command starts everything.
+Then open the URL printed in the terminal (default: `http://localhost:8501`) in your browser. That's it — one command starts everything.
 
 > First run downloads ~2.6 GB of model weights (CLIP, OWLv2, EasyOCR). They are cached locally; subsequent starts take ~30–60 seconds.
 
 ### Option 2 — Docker (no Python setup required)
 
 ```bash
-git clone https://github.com/your-username/FindIt
+git clone https://github.com/yashtamhane/FindIt
 cd FindIt
 docker compose up --build
 ```
 
-Opens on **http://localhost:8501**. The `temp/` folder is volume-mounted so uploaded files persist.
+Open the URL printed in the terminal (default: `http://localhost:8501`). The `temp/` folder is volume-mounted so uploaded files persist.
 
 ---
 
